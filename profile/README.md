@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://lyren.cc/"><img src="https://raw.githubusercontent.com/lyren-lang/.github/main/profile/assets/lyren.png" width="224" alt="Lyren"></a>
+  <a href="https://lyren.cc/"><img src="https://raw.githubusercontent.com/lyren-lang/.github/main/profile/assets/lyren.png" width="800" alt="Lyren"></a>
 </p>
 
 <p align="center">
